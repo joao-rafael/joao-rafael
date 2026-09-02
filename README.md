@@ -3,7 +3,7 @@
 </h1>
 
 <p>
-  💻 Senior Software Engineer @ <b>ADP</b> (via <b>Zallpy</b>)<br/>
+  💻 Senior Software Engineer @ <b>Bank of Montreal</b> (via <b>Exadel</b>)<br/>
   🚀 Building modern web and mobile experiences
 </p>
 
