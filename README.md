@@ -10,7 +10,7 @@
 ### 🧠 About Me  
 
 - 🔧 **What I do:**  
-  Front-End (Web and Mobile) development using **Stencil**, **Angular**, **React**, **TypeScript**, **Flutter**, and **Node.js**.  
+  Front-End (Web and Mobile) development using **Angular**, **React**, **TypeScript**, **Flutter**, and **Node.js**.  
 
 - ❤️ **Passionate about:**  
   Human Factors in Computing Systems and crafting seamless user experiences.
